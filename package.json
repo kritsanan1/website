@@ -52,7 +52,7 @@
     "https-localhost": "^4.7.1",
     "iconify-icon": "^3.0.0",
     "lite-youtube-embed": "^0.3.3",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "sass": "1.69.7",
     "sitemap": "^8.0.0",
     "std-env": "^3.9.0",
